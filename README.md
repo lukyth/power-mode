@@ -27,4 +27,4 @@ Just move the cursor and see
 Pull requests are welcome, big and small!
 
 ## License
-MIT © [Kanitkorn Sujautra](https://kanitkorn.com)
+MIT © [Kanitkorn Sujautra](https://kanitkorn.com) .
